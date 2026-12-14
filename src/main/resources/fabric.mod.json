@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "create_tweaked_controllers",
+  "version": "${version}",
+  "name": "Create: Tweaked Controllers (unofficial Create Fly port)",
+  "description": "A linked controller with gamepad buttons and analog axes. Unofficial 26.3 Fabric port, made with AI.",
+  "authors": ["getItemFromBlock"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.getitemfromblock.create_tweaked_controllers.TweakedControllers"],
+    "client": ["com.getitemfromblock.create_tweaked_controllers.client.TweakedControllersClient"]
+  },
+  "mixins": ["create_tweaked_controllers.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": ">=26.3- <26.4-",
+    "fabric-api": "*",
+    "create": ">=6.0.9-3 <6.1.0"
+  }
+}

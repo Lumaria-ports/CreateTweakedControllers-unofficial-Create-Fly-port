@@ -1,0 +1,9 @@
+{
+  "sources": [
+    {
+      "type": "minecraft:single",
+      "resource": "create:block/redstone_antenna",
+      "sprite": "create_tweaked_controllers:item/redstone_antenna"
+    }
+  ]
+}
