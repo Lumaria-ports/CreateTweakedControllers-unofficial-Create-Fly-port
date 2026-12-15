@@ -1,3 +1,19 @@
+> [!IMPORTANT]
+> **This is an unofficial Minecraft 26.3 (Fabric / Create Fly) port, made with AI.**
+> The porting work was done by **Claude**, an AI model by
+> Anthropic, directed by the owner of this repository. Treat the code as AI-written: it has not
+> had a line-by-line human review.
+>
+> It is not made or endorsed by the original author. Please report problems with this port here, not to them.
+>
+> - **Started from:** [getItemFromBlock/Create-Tweaked-Controllers](https://github.com/getItemFromBlock/Create-Tweaked-Controllers), 1.21.1 port by McArctic
+> - **Changes:** ported to Fabric 26.3 and Create Fly
+> - **Testing:** beta: automated server and client tests; not yet tried with a real gamepad
+> - **Art:** the original mod's, added at build time. The controller item textures reuse part of Create's linked controller (a file
+>   older than Create's 21 September 2025 license change).
+> - **License:** MIT, as before (see `LICENSE`)
+> - **Modified:** December 2026
+
 # Create: Tweaked Controllers, unofficial Create Fly port (Minecraft 26.3, Fabric)
 
 A port of [Create: Tweaked Controllers](https://github.com/getItemFromBlock/Create-Tweaked-Controllers)
